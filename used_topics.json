@@ -1114,6 +1114,42 @@
       "subject_key": "formation habit",
       "fact": "Intermittent reinforcement, where rewards are unpredictable, creates the strongest and most persistent habits.",
       "fingerprint": "reinforcement unpredictable intermittent uncertainty persistent formation strongest constant exactly persist harder reward strong succes brain build creat habit super weird"
+    },
+    {
+      "date": "2026-12-04T01:25:40",
+      "category": "social psychology: crowds, conformity, persuasion, why we copy others",
+      "format": "myth_vs_truth",
+      "hook_style": "payoff_promise",
+      "loop_style": "mirror_loop",
+      "title": "Why Everyone Pretends To Agree 🤫",
+      "subject": "pluralistic ignorance",
+      "subject_key": "ignorance pluralistic",
+      "fact": "Pluralistic ignorance causes people in a crowd to secretly disagree with a situation while outwardly pretending to support it because they assume everyone else agrees.",
+      "fingerprint": "pluralistic collective completely ignorance outwardly situation disagree everyone secretly pretend support assume hidden inside people agree along crowd weird agre"
+    },
+    {
+      "date": "2026-12-04T01:25:59",
+      "category": "everyday human behaviour: why people do small things in daily life (phone, friends, family, work)",
+      "format": "shocking_fact",
+      "hook_style": "direct_question",
+      "loop_style": "lead_in_loop",
+      "title": "Why liars suddenly stop using this word 🤥",
+      "subject": "deception psychology",
+      "subject_key": "deception psychology",
+      "fact": "When people are caught in a lie, their brains prioritize reducing cognitive load over details, causing them to unconsciously drop pronouns like 'I' or 'my' to psychologically distance themselves from the deception.",
+      "fingerprint": "psychologically unconsciously completely prioritize psychology cognitive deception ownership distance language suddenly themselv distanc massive pronoun action caught detail effort energy"
+    },
+    {
+      "date": "2026-12-04T01:26:34",
+      "category": "psychology of first impressions, attraction and body language (only well-established findings)",
+      "format": "mystery_explained",
+      "hook_style": "number_shock",
+      "loop_style": "answer_loop",
+      "title": "Why Your Voice Changes Around Certain People 🗣️",
+      "subject": "vocal convergence",
+      "subject_key": "convergence vocal",
+      "fact": "People unconsciously mirror the speech rate and vocal pitch of someone they are trying to impress, a phenomenon known as phonetic convergence.",
+      "fingerprint": "unconsciously convergence phenomenon phonetic certain instant percent someone special around impres mirror ninety people social speech adapt brain chang exact"
     }
   ]
 }
